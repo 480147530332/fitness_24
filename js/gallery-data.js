@@ -20,7 +20,7 @@ window.GALLERY_ITEMS = [
     category: "clients",
     categoryLabel: "Clients & Community",
     title: "Strength & Physique Coaching",
-    caption: "Training session camaraderie with Suresh More in Mumbai.",
+    caption: "1yrs Training session with my friend mari in chembur, Mumbai.",
     alt: "Suresh More with a fitness training partner showing strength conditioning results"
   },
   {
@@ -29,7 +29,7 @@ window.GALLERY_ITEMS = [
     height: 1024,
     category: "clients",
     categoryLabel: "Clients & Community",
-    title: "A Special Fitness Community Moment with Aaditya Thackeray",
+    title: "A Special (5 months) of Fitness Community Moment with Aaditya Thackeray",
     caption: "A memorable photograph with Aaditya Thackeray, reflecting the connections and experiences shared throughout Suresh More's fitness journey in Mumbai.",
     alt: "Suresh More with Aaditya Thackeray in a South Mumbai residential building lobby"
   },
@@ -49,7 +49,7 @@ window.GALLERY_ITEMS = [
     height: 1133,
     category: "clients",
     categoryLabel: "Clients & Community",
-    title: "Long-Term Coaching with Amit Patni sir",
+    title: "A 6 years of Long-Term Coaching with Amit Patni sir",
     caption: "Moments shared with clients outdoors after fitness sessions.",
     alt: "Suresh More outdoors smiling alongside a client in Mumbai"
   },
@@ -79,7 +79,7 @@ window.GALLERY_ITEMS = [
     height: 1133,
     category: "clients",
     categoryLabel: "Clients & Community",
-    title: "Fitness Moments with Marathi Actor Santos Javekar",
+    title: "1yrs Fitness Moments with Marathi Actor Santos Javekar",
     caption: "A memorable training moment with Marathi actor Santos Javekar. Dedicated to pushing boundaries, building strength, and celebrating fitness milestones together.",
     alt: "Suresh More with Marathi Actor Santos Javekar"
   },
